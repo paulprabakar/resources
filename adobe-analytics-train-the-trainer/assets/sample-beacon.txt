@@ -1,0 +1,19 @@
+# Example Adobe Analytics Beacon (querystring-like)
+# For learning use; values are illustrative.
+
+s:cn=www.example.com
+s:ns=example
+s:pageName=products:details:nordic-boots
+s:ch=products
+s:server=web-01
+s:events=event1,event3=129.99
+# event1: product view (counter)
+# event3: revenue (currency) representing product price
+s:prop1=device:mobile
+s:prop2=channel:paid
+s:eVar1=campaign:paid_us_202508_snowlaunch
+s:eVar2=sku:BOOT-00981
+s:eVar3=user:loyalty:gold
+s:purchaseID=
+s:pe=
+# Check that eVar1 persists across hits; prop1 is hit-scoped (do not expect persistence).

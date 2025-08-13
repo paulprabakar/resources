@@ -1,0 +1,16 @@
+{
+  "name": "adobe-analytics-train-the-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adobe Analytics combined class: slides, scripts, labs, quizzes, and deck generators.",
+  "scripts": {
+    "start": "node create-pptx-deck.js",
+    "pptx": "node create-pptx-deck.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

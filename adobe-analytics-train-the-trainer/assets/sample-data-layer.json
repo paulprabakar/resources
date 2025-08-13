@@ -1,0 +1,28 @@
+{
+  "page": {
+    "name": "products:details:nordic-boots",
+    "category": {
+      "primaryCategory": "products",
+      "subCategory": "footwear"
+    }
+  },
+  "user": {
+    "visitorId": "abc123",
+    "loggedIn": true,
+    "loyaltyTier": "gold"
+  },
+  "product": {
+    "sku": "BOOT-00981",
+    "name": "Nordic Boots",
+    "price": 129.99
+  },
+  "campaign": {
+    "id": "paid_us_202508_snowlaunch",
+    "source": "search",
+    "medium": "cpc"
+  },
+  "events": {
+    "productView": true,
+    "wishlistAdd": false
+  }
+}
